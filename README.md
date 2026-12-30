@@ -119,33 +119,21 @@ An interactive quiz website with an animated background.
 
 ## `~/connect`
 
-<div align="center">
-
-<a href="https://github.com/ArmanC0des">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://www.linkedin.com/in/arman-amir-782086423/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<br/><br/>
-
-```bash
-$ echo "Building. Breaking. Learning. Repeating."
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer"/>
-
-</div>
 
 <div align="center">
 
 ## 🐍 My GitHub Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArmanC0des/ArmanC0des/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArmanC0des/ArmanC0des/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ArmanC0des/ArmanC0des/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/ArmanC0des/ArmanC0des/output/github-contribution-grid-snake-dark.svg">
+
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/ArmanC0des/ArmanC0des/output/github-contribution-grid-snake.svg">
+
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/ArmanC0des/ArmanC0des/output/github-contribution-grid-snake.svg"
+    width="100%">
 </picture>
 
 </div>
