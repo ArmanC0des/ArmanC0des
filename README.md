@@ -7,7 +7,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Computer+Science+Student+%40+KIET;Aspiring+Big+Data+Engineer;C%2B%2B+%7C+Python+%7C+Web+Development;Exploring+Cloud+%26+AI;Turning+Ideas+Into+Code." />
 
-<br/>
+ <br/>
 
 <a href="https://github.com/ArmanC0des">
 <img src="https://img.shields.io/badge/GitHub-ArmanC0des-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF"/>
