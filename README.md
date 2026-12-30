@@ -11,7 +11,7 @@
 <a href="https://www.linkedin.com/in/arman-amir-782086423/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-<a href="https://leetcode.com/u/ArmanC0des/">
+<a href="https://leetcode.com/u/ArmanAmir/">
   <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
@@ -31,7 +31,7 @@ int main() {
     string university = "KIET";
     string goal = "Aspiring Big Data Engineer";
 
-    cout << "Hello, World!";
+    
     return 0;
 }
 ```
@@ -105,7 +105,7 @@ An interactive quiz website with an animated background.
 
 <div align="center">
 
-<a href="https://leetcode.com/u/ArmanC0des/">
+<a href="https://leetcode.com/u/ArmanAmir/">
 <img src="https://img.shields.io/badge/LeetCode-ArmanC0des-orange?style=for-the-badge&logo=leetcode"/>
 </a>
 
