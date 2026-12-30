@@ -1,109 +1,139 @@
 
 <div align="center">
 
-# Arman Amir
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&text=Arman%20Amir&fontSize=55&color=0:0f172a,100:2563eb&fontColor=ffffff&stroke=3b82f6&animation=fadeIn&desc=Computer%20Science%20Student%20%7C%20Developer%20in%20Progress&descSize=16&descAlignY=75" width="100%" />
 
-**Computer Science Student @ KIET | Aspiring Big Data Engineer**
+<br/>
 
-*C++ • Python • Web Development • Cloud Computing*
-
-[![GitHub](https://img.shields.io/badge/GitHub-ArmanC0des-181717?style=flat&logo=github)](https://github.com/ArmanC0des)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arman_Amir-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/arman-amir-782086423/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-ArmanC0des-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/ArmanC0des/)
-[![Codolio](https://img.shields.io/badge/Codolio-ArmanC0des-6C5CE7?style=flat)](https://codolio.com/profile/ArmanC0des)
+<a href="https://github.com/ArmanC0des">
+  <img src="https://img.shields.io/badge/GitHub-ArmanC0des-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/arman-amir-782086423/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://leetcode.com/u/ArmanC0des/">
+  <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 
 </div>
 
 ---
 
-### About
+## `whoami`
 
-I'm a Computer Science undergraduate at **KIET Deemed-to-be University**, interested in building useful software and exploring emerging technologies.
+```cpp
+#include <iostream>
+using namespace std;
 
-I work with C++ and Python, build web projects, and am currently strengthening my problem-solving and Data Structures & Algorithms fundamentals. I'm particularly interested in **Big Data, AWS, Cloud Computing and AI**.
+int main() {
+    string name = "Arman Amir";
+    string role = "Computer Science Student";
+    string university = "KIET";
+    string goal = "Aspiring Big Data Engineer";
 
-### Education
+    cout << "Hello, World!";
+    return 0;
+}
+```
 
-- **B.Tech, Computer Science** — KIET Deemed-to-be University, Ghaziabad
-- **Currently:** Undergraduate student
+- 🎓 B.Tech Computer Science @ KIET
+- 💻 Interested in Software Development & Cloud Technologies
+- ☁️ Exploring AWS, Big Data and AI
+- 🧠 Currently improving C++ and Data Structures & Algorithms
+- 🚀 Learning by building real-world projects
 
-### `> PROJECTS`
+---
 
-#### 01. Ishara AI — Sign Language Communication
+## `~/tech-stack`
 
-An accessibility-focused project that helps bridge communication by translating sign-language gestures into text and speech. The project also includes video calling and live-caption functionality.
+<div align="center">
 
-- Gesture/sign recognition
-- Text output and voice output
+<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,sql,git,github,vscode,aws,firebase&perline=6" />
+
+</div>
+
+---
+
+## `~/projects`
+
+### <img src="https://img.shields.io/badge/01-ISHARA_AI-2563EB?style=flat-square"/> — Sign Language Communication
+
+An accessibility-focused project that translates sign-language gestures into text and speech.
+
+- Gesture recognition
+- Text and voice output
 - Video calling and live captions
-- Presented at **KIET Innotech**
+- Presented at KIET Innotech
 
-**[Live Application ↗](https://teamsync-isharaai.netlify.app/)**
+[↗ Open Live Project](https://teamsync-isharaai.netlify.app/)
 
-#### 02. Personal Portfolio
+### <img src="https://img.shields.io/badge/02-PORTFOLIO-16A34A?style=flat-square"/> — Personal Portfolio
 
-A personal website presenting my developer profile, skills and projects.
+A personal developer portfolio showcasing my profile, skills and work.
 
-- Personal portfolio and project showcase
-- Built with web technologies
+[↗ Source Code](https://github.com/ArmanC0des/portfolio-website) · [↗ Live Website](https://6b317cd5a13005e1e65b3988--amazing-bombolone-3efe6f.netlify.app/)
 
-**[Repository ↗](https://github.com/ArmanC0des/portfolio-website)** · **[Live Website ↗](https://6b317cd5a13005e1e65b3988--amazing-bombolone-3efe6f.netlify.app/)**
+### <img src="https://img.shields.io/badge/03-QUIZ_WEBSITE-9333EA?style=flat-square"/> — Interactive Quiz
 
-#### 03. Quiz Website
+An interactive quiz website with an animated background.
 
-An interactive daily quiz website with an animated background and an engaging user experience.
-
-**[Repository ↗](https://github.com/ArmanC0des/Quiz-Website)**
-
-#### 04. Other GitHub Work
-
-Explore my other public repositories and experiments on GitHub.
-
-**[All Repositories ↗](https://github.com/ArmanC0des?tab=repositories)**
-
-### Achievements & Activities
-
-- Completed an **AWS certificate course**.
-- Presented **Ishara AI** at KIET Innotech.
-- Participated in college hackathon activities.
-
-### Competitive Programming
-
-- **LeetCode:** [ArmanC0des ↗](https://leetcode.com/u/ArmanC0des/)
-- **Codolio:** [ArmanC0des ↗](https://codolio.com/profile/ArmanC0des)
-
-### Core Tech Stack
-
-<div align="center">
-
-**Languages & Web**
-
-<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js,sql" alt="C++, Python, HTML, CSS, JavaScript, SQL" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,aws,firebase" alt="Git, GitHub, VS Code, AWS, Firebase" />
-
-</div>
-
-### Currently Learning
-
-- C++ and Data Structures & Algorithms
-- Problem solving and competitive programming
-- AWS and cloud fundamentals
-- Building practical web and software projects
+[↗ Source Code](https://github.com/ArmanC0des/Quiz-Website)
 
 ---
 
+## `~/currently-learning`
+
+```text
+[+] C++ & Data Structures
+[+] Problem Solving
+[+] Competitive Programming
+[+] AWS & Cloud Fundamentals
+[+] Software Development
+```
+
+---
+
+## `~/certifications-and-activities`
+
+- AWS Certificate Course — Completed
+- Ishara AI — KIET Innotech Project Presentation
+- College Hackathon Participation
+
+---
+
+## `~/coding-profiles`
+
 <div align="center">
 
-**Connect with me**
+<a href="https://leetcode.com/u/ArmanC0des/">
+<img src="https://img.shields.io/badge/LeetCode-ArmanC0des-orange?style=for-the-badge&logo=leetcode"/>
+</a>
 
-[GitHub](https://github.com/ArmanC0des) ·
-[LinkedIn](https://www.linkedin.com/in/arman-amir-782086423/) ·
-[LeetCode](https://leetcode.com/u/ArmanC0des/) ·
-[Codolio](https://codolio.com/profile/ArmanC0des)
+<a href="https://codolio.com/profile/ArmanC0des">
+<img src="https://img.shields.io/badge/Codolio-My_Profile-7c3aed?style=for-the-badge"/>
+</a>
 
-*Keep learning. Keep building.*
+</div>
+
+---
+
+## `~/connect`
+
+<div align="center">
+
+<a href="https://github.com/ArmanC0des">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/arman-amir-782086423/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<br/><br/>
+
+```bash
+$ echo "Building. Breaking. Learning. Repeating."
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer"/>
 
 </div>
